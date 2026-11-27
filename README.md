@@ -1,19 +1,26 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="varshith-dev's GitHub profile" src="dark_mode.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0E75B6&height=220&section=header&text=Varshith%20Chowdary&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=0E75B6&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+Infrastructure+Engineer;LLM+Deployment+Specialist;Cloud+Native+Systems;Backend+Architecture+Engineer"/>
 
 <br/>
+
 <img src="https://komarev.com/ghpvc/?username=varshith-dev&style=for-the-badge&color=0E75B6"/>
-
 <img src="https://img.shields.io/github/followers/varshith-dev?style=for-the-badge&color=0E75B6&labelColor=111111"/>
-
 <img src="https://img.shields.io/github/stars/varshith-dev?style=for-the-badge&color=0E75B6&labelColor=111111"/>
 
-<br/><br/>
+</div>
 
-
+<br/>
 
 ---
 
@@ -79,9 +86,7 @@ Currently focused on:
 <div align="center">
 
 <img src="https://img.shields.io/badge/Gemini_AI_Studio-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/AI_Inference-FF6F00?style=for-the-badge"/>
-
 <img src="https://img.shields.io/badge/Open_Source_LLMs-111111?style=for-the-badge"/>
 
 </div>
@@ -100,13 +105,9 @@ Currently focused on:
 ### Models
 
 <img src="https://img.shields.io/badge/Gemma_2B-4285F4?style=for-the-badge"/>
-
 <br/>
-
 <img src="https://img.shields.io/badge/Microsoft_Phi_4_Mini-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-
 <br/>
-
 <img src="https://img.shields.io/badge/Qwen_2.5_3B-7C3AED?style=for-the-badge"/>
 
 </td>
@@ -116,17 +117,11 @@ Currently focused on:
 ### Deployment Stack
 
 <img src="https://img.shields.io/badge/llama.cpp-111111?style=for-the-badge"/>
-
 <br/>
-
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
 <br/>
-
 <img src="https://img.shields.io/badge/Uvicorn-4051B5?style=for-the-badge"/>
-
 <br/>
-
 <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
 
 </td>
@@ -151,11 +146,8 @@ Currently focused on:
 <div align="center">
 
 <img src="https://img.shields.io/badge/Oracle_Cloud_OCI-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 
 </div>
@@ -225,7 +217,6 @@ Researching scalable cloud-native backend architectures and AI systems.
 <div align="center">
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=varshith-dev&show_icons=true&theme=tokyonight&hide_border=true"/>
-
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshith-dev&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
