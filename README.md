@@ -1,10 +1,14 @@
 # Hi, I'm Varshith Chowdary
 
-Microsoft Learn Student Ambassador and B.Tech Computer Science (Data Science) student in Hyderabad (2025–2029).
+Creator of Tillustack breaking down tech and building AI student tools.
 
-I build small student tools like Viva Room, which quizzes you from your own notes, and create tech content as Tillustack — breaking down the tech everyone's talking about.
+I create Tillustack, breaking down the tech everyone is talking about, and build AI student tools like Viva Room that quizzes you from your own notes. I host hands-on workshops and build in public at DevDay Exchange, GDG Hyderabad and Codex community events.
 
-Currently learning Python and DSA in public.
+B.Tech Computer Science (Data Science) student in Hyderabad (2025-2029). Microsoft Learn Student Ambassador. Learning Python and DSA and shipping small tools every week.
 
-- Website: https://tillustack.com
+## Proof of work
+- Tillustack: https://tillustack.com
+- Viva Room: AI viva examiner that quizzes you from your own notes
+- Workshops and builder events: DevDay Exchange, GDG Hyderabad buildathons, Codex community meetups
 - LinkedIn: https://www.linkedin.com/in/varshith-code
+- X: https://x.com/Varshith_code
